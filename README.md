@@ -759,4 +759,4 @@ uber-ncr-ride-operations/
 
 - GitHub: [CryptedBlade](https://github.com/CryptedBlade)
 - LinkedIn: [linkedin.com/in/harshhhhhh](https://linkedin.com/in/harshhhhhh)
-- Portfolio: [harshhhhhdata.lovable.app](https://harshhhhhdata.lovable.app)
+- Portfolio: [harshhhhhdata.pages.dev](https://harshhhhhdata.pages.dev)
